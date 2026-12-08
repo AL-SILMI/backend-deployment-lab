@@ -1,0 +1,44 @@
+.monitoring-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.monitoring-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.monitor-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.monitor-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.monitor-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+@media (max-width: 960px) {
+  .monitoring-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .monitoring-grid {
+    grid-template-columns: 1fr;
+  }
+}

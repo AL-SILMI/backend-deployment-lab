@@ -1,0 +1,19 @@
+{
+  "name": "backend-deployment-lab-backend",
+  "version": "1.0.0",
+  "description": "Express + Mongoose REST API for Backend Deployment Lab",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed/seedStudents.js"
+  },
+  "keywords": ["express", "mongodb", "mongoose", "rest-api", "render"],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.10.1"
+  }
+}
